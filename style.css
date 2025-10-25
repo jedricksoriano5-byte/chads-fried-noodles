@@ -1,0 +1,454 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #3c0d0d;
+  color: white;
+  line-height: 2.5;
+}
+
+/* Header/Nav */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #6b1b1b;
+  padding: 1rem 2rem;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.nav-menu {
+    display: flex;
+    position: sticky;
+    z-index: 0;
+}
+/* Logo styling */
+.logo {
+  display: flex;
+  align-items: center;
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: white;
+}
+
+.logo img {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+  margin-right: 10px;
+  border-radius: 50%;
+  background-color: #fff;
+  padding: 5px;
+}
+
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: rgb(255, 255, 255);
+  padding: 8px 16px;
+  border-radius: 20px;
+  transition: none;
+}
+
+.nav-links li a:hover,
+.nav-links li a.active {
+  background-color: #fdfdfd;
+  color: #000;
+}
+
+/* Hero */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 4rem 2rem;
+  flex-wrap: wrap;
+}
+
+.hero-text {
+  flex: 1 1 500px;
+  padding-right: 2rem;
+}
+
+.hero-text h3 span {
+  color: orange;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.hero-text h1 {
+  font-size: 2.5rem;
+  margin: 1rem 0;
+}
+
+.hero-text p {
+  margin-bottom: 1.5rem;
+  color: orange;
+}
+
+.buttons {
+  display: flex;
+  gap: 1rem;
+}
+
+.btn {
+  padding: 0.75rem 1.5rem;
+  text-decoration: none;
+  border-radius: 30px;
+  font-weight: bold;
+}
+
+.btn.primary {
+  background-color: #ffa31a;
+  color: black;
+}
+
+.btn.secondary {
+  border: 2px solid #ffa31a;
+  color: white;
+}
+
+/* Hero Image */
+.hero-image img {
+  max-width: 400px;
+  width: 100%;
+}
+
+/* Sections */
+section {
+  padding: 4rem 2rem;
+  text-align: center;
+  max-height: 100vh;
+  border: 1px rgb(228, 167, 0)solid;
+}
+
+section h2 {
+  font-size: 2rem;
+  color: #ffa31a;
+}
+.menu-item {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.menu-item:hover {
+  transform: scale(1.03);
+  box-shadow: 0 4px 20px rgba(189, 8, 38, 0.3);
+}
+
+
+.menu-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.menu-item {
+  background-color: #4e1919;
+  border-radius: 10px;
+  padding: 1rem;
+  width: 250px;
+  text-align: center;
+}
+
+.menu-item img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+  
+.menu-item img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.menu-item p {
+  margin-top: 1rem;
+  font-weight: bold;
+  color: #ffa31a;
+}
+ 
+#why-choose-us ul {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: large;
+  list-style: none;
+  padding: 0;
+  color: #ffffff;
+}
+
+#why-choose-us li {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: larger;
+  margin-bottom: 0.5rem;
+  padding-left: 1.5rem;
+  position: relative;
+}
+
+#why-choose-us li::before {
+  content: '✔️';
+  position: absolute;
+  left: 0;
+  color: #ffffff;
+}
+footer{
+    background-color: #111;
+}
+.footerContainer{
+    width: 100%;
+    padding: 70px 30px 20px;
+}
+.socialIcons{
+    display: flex;
+    justify-content: center;
+}
+.socialIcons a{
+    text-decoration: none;
+    padding: 10px;
+    background-color: white;
+    margin: 10px;
+    border-radius: 50%;
+}
+.socialIcons a i{
+    font-size: 2em;
+    color: black;
+    opacity: 0.9;
+}
+/* Hover Effects on Social Media Icons */
+.socialIcons a:hover{
+    background-color: #111;
+    transition: 0.5s;
+}
+.socialIcons a:hover{
+    color: rgb(148, 72, 72);
+    transition: 0.5s;
+
+}
+.footerNav{
+    margin: 30px 0;
+}
+.footerNav ul li a{
+    color: white;
+    margin: 20px;
+    text-decoration: none;
+    font-size: 1.3em;
+    opacity: 0.7;
+    transition: 0.5s;
+}
+.footerNav ul li a:hover{
+    opacity: 1;
+}
+.footerBottom p{
+    color: rgb(235, 235, 235);
+
+}
+
+
+
+/* VISIT US SECTION */
+#visit {
+  background-color: #4e1919;
+  color: #fff;
+  text-align: center;
+  padding: 3rem 2rem;
+}
+
+#visit h2 {
+  color: #ffa31a;
+  margin-bottom: 1rem;
+}
+
+#visit p {
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+}
+
+
+/* ========================= */
+/* 📱 RESPONSIVE DESIGN */
+/* ========================= */
+
+/* For tablets and small laptops */
+@media (max-width: 1024px) {
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center;
+  }
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-text {
+    padding-right: 0;
+  }
+
+  .hero-image img {
+    max-width: 80%;
+    margin-top: 2rem;
+  }
+
+  .menu-grid {
+    gap: 1.5rem;
+  }
+
+  section {
+    padding: 3rem 1.5rem;
+  }
+}
+
+/* For mobile devices (portrait) */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    align-items: center;
+    padding: 1rem;
+  }
+
+  .logo {
+    font-size: 1.4rem;
+    text-align: center;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    text-align: center;
+    gap: 0.8rem;
+  }
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 2rem 1rem;
+  }
+
+  .hero-text h2 {
+    font-size: 1.5rem;
+  }
+
+  .hero-image img {
+    max-width: 90%;
+  }
+
+  .menu-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .menu-item {
+    width: 90%;
+  }
+
+  #why-choose-us ul {
+    font-size: medium;
+  }
+
+  footer {
+    text-align: center;
+  }
+
+  .socialIcons {
+    flex-wrap: wrap;
+  }
+}
+
+/* For very small screens (phones under 480px) */
+@media (max-width: 480px) {
+  body {
+    line-height: 1.8;
+  }
+
+  .logo img {
+    width: 45px;
+    height: 45px;
+  }
+
+  .logo span {
+    font-size: 1.2rem;
+  }
+
+  .hero-text h2 {
+    font-size: 1.2rem;
+  }
+
+  .menu-item p {
+    font-size: 0.9rem;
+  }
+
+  #visit p {
+    font-size: 1rem;
+  }
+
+  .footerBottom p {
+    font-size: 0.8rem;
+  }
+}
+
+/* ============================== */
+/* 🍔 BURGER MENU TOGGLE STYLES */
+/* ============================== */
+
+.menu-toggle {
+  display: none;
+  font-size: 1.8rem;
+  color: white;
+  cursor: pointer;
+}
+
+/* Hide nav by default on small screens */
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: block;
+    position: absolute;
+    right: 2rem;
+    top: 1.2rem;
+  }
+
+  nav {
+    width: 100%;
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    text-align: center;
+    background-color: #6b1b1b;
+    width: 100%;
+    padding: 1rem 0;
+    gap: 1rem;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav-links li a {
+    display: block;
+    padding: 0.75rem;
+    font-size: 1.1rem;
+  }
+}
+
